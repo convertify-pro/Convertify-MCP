@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "convertify": {
+      "command": "C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Programs\\Convertify\\Convertify-MCP.exe",
+      "args": [],
+      "env": {
+        "CONVERTIFY_CLI_PATH": "C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Programs\\Convertify\\Convertify-CLI.exe"
+      }
+    }
+  }
+}
